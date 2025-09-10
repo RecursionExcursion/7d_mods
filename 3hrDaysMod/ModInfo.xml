@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="3hrDays"/>
+    <DisplayName value="3 hr Days" />
+    <Version value="0.0.0"/>
+    <Description value="This adds the option of 180 minute days."/>
+    <Author value="RecursionExcursion"/>
+    <Website value="http://7daystodie.com"/>
+</xml>

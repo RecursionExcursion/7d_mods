@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <set xpath="//gameoption[@name='DayNightLength']/@values">
+    10, 20, 30, 40, 50, 60, 90, 120, 180
+  </set>
+</configs>
