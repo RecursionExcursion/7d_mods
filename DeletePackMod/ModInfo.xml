@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="DeleteBackPackonDeath"/>
+    <DisplayName value="Lose backpack on death" />
+    <Version value="0.0.0"/>
+    <Description value="Deletes player backpack on death"/>
+    <Author value="RecursionExcursion"/>
+    <Website value="http://7daystodie.com"/>
+</xml>

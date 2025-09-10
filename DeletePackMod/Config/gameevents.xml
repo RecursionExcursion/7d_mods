@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <append xpath="/gameevents/action_sequence[@name='game_on_death_injured']">
+    <action class="RemoveItems">
+      <property name="items_location" value="Backpack" param1="itemlocation"/>
+    </action>
+  </append>
+</configs>
